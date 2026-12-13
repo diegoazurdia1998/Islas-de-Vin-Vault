@@ -11,6 +11,11 @@
     "Aldric": "checkbox",
     "Alexander": "checkbox",
     "Eliwood": "checkbox",
-    "Felinor": "checkbox"
+    "Felinor": "checkbox",
+    "Cobre": "number",
+    "Plata": "number",
+    "Electrum": "number",
+    "Oro": "number",
+    "Platino": "number"
   }
 }

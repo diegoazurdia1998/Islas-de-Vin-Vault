@@ -12,3 +12,8 @@ desktop.ini
 
 # Logs/cache temporales de plugins
 *.log
+
+
+
+# Ignore Smart Environment folder
+.smart-env

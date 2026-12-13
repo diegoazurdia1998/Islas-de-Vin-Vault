@@ -11,8 +11,7 @@ SourceFeruchemy: [Cobre, Zinc, Latón, Bronce, Oro]
 BaseClass: Wizard
 ---
 
-# 🪙 [[Feruquimia|Clase Feruquímica]]
-: [[Hoja de Personaje - Alexander Mizucultus|Guardián del Conocimiento]]
+# 🪙 [[Feruquimia|Clase Feruquímica]]: [[Hoja de Personaje - Alexander Mizucultus|Guardián del Conocimiento]]
 
 > "El conocimiento no es poder. El poder es saber cuándo almacenar un recuerdo y cuándo extraerlo. Soy la biblioteca viviente." 
 > — *Alexander Mizucultus, Guardián del Conocimiento*

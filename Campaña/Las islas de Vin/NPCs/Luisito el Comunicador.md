@@ -1,10 +1,10 @@
 ---
 type: NPC
 npc_status: Vivo
-race: ""
-class: ""
-faction: ""
-location: "[[Ciudad Principal]]"
+race: Humano
+class: Warrior
+faction: Gremio de mercenarios
+location: "[[Astillero de Wayne]]"
 relationship: Neutral
 tags:
   - npc

@@ -18,7 +18,14 @@
       "query": "path:\"Campaña/Las islas de Vin/02 Jugadores\"  ",
       "color": {
         "a": 1,
-        "rgb": 14725458
+        "rgb": 15771929
+      }
+    },
+    {
+      "query": "path:dnd.srd.5.1-main  ",
+      "color": {
+        "a": 1,
+        "rgb": 11657298
       }
     }
   ],
@@ -32,6 +39,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.16348370567220397,
-  "close": true
+  "scale": 0.22920135941749112,
+  "close": false
 }

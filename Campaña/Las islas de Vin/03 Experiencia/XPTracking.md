@@ -24,7 +24,7 @@ Type: Experience Tracker
 - (sesion: 10) — (aldric:: 5) | (eliwood:: 7) | (alexander:: 8) | (felinor:: 7)
 - (sesion: 11) — (aldric:: 0)  | (eliwood:: 12) | (alexander:: 14) | (felinor:: 13) 
 - (sesion: 12) — (aldric:: 20)  | (eliwood:: 16) | (alexander:: 17) | (felinor:: 16)
-- 
+- (sesion: 13) — (aldric:: 0)  | (eliwood:: 15) | (alexander:: 17) | (felinor:: 15)
 
 ## 🏆 Totales Calculados Automáticamente
 ```dataviewjs

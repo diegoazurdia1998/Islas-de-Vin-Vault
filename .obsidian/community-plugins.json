@@ -1,7 +1,8 @@
 [
-  "templater-obsidian",
   "dataview",
   "buttons",
   "regex-replace",
-  "obsidian-dice-roller"
+  "obsidian-dice-roller",
+  "templater-obsidian",
+  "copilot"
 ]

@@ -2,7 +2,7 @@
 Tipo-Nota: Metal-Personaje
 Sistema: Feruquimia
 Metal: Zinc
-CA-Actuales: 4
+CA-Actuales: 10
 CA-Max: 10
 Estado: Normal
 ---

@@ -9,6 +9,7 @@ Eliwood:
 Felinor:
 ---
 
+
 #  Sesión Viernes 4 Septiembre 2026 - 
 
 > [!info]- **Resumen Rápido (para leer en voz alta)**
